@@ -1,0 +1,16 @@
+// Custom.scss
+// Option A: Include all of Bootstrap
+
+// Include any default variable overrides here (though functions won’t be available)
+
+$primary: #FF6F61;
+$secondary: #1E1E2F;
+$tertiaire: #F7F7F7;
+$accent:#FFC301;
+
+$font-family-sans-serif: "poppins", sans-serif !default;
+$font-family-serif: "roboto", serif !default;
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// Then add additional custom code here
