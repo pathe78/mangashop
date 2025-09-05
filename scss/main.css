@@ -487,10 +487,7 @@ select:disabled {
 button,
 [type=button],
 [type=reset],
-[type=submit] {
-  -webkit-appearance: button;
-  appearance: none;  
-}
+[type=submit] 
 button:not(:disabled),
 [type=button]:not(:disabled),
 [type=reset]:not(:disabled),
@@ -546,8 +543,7 @@ legend + * {
 }
 
 [type=search] {
-  -webkit-appearance: textfield;
-  appearance: none;  
+  
   outline-offset: -2px;
 }
 [type=search]::-webkit-search-cancel-button {
@@ -573,8 +569,7 @@ legend + * {
 
 ::file-selector-button {
   font: inherit;
-  -webkit-appearance: button;
-  appearance: none;  
+  
 }
 
 output {
@@ -2058,31 +2053,31 @@ progress {
 @media (max-width: 575.98px) {
   .table-responsive-sm {
     overflow-x: auto;
-    overflow-y: auto;
+    
   }
 }
 @media (max-width: 767.98px) {
   .table-responsive-md {
     overflow-x: auto;
-    overflow-y: auto;
+  
   }
 }
 @media (max-width: 991.98px) {
   .table-responsive-lg {
     overflow-x: auto;
-    overflow-y: auto;
+    
   }
 }
 @media (max-width: 1199.98px) {
   .table-responsive-xl {
     overflow-x: auto;
-    overflow-y: auto;
+    
   }
 }
 @media (max-width: 1399.98px) {
   .table-responsive-xxl {
     overflow-x: auto;
-    overflow-y: auto;
+  
   }
 }
 .form-label {
@@ -11982,4 +11977,43 @@ textarea.form-control-lg {
   .d-print-none {
     display: none !important;
   }
+}
+html {
+  position: relative;
+}
+
+main {
+  margin-bottom: 400px;
+}
+
+footer.footer {
+  padding: 15px;
+  position: absolute;
+  bottom: 0%;
+  width: 100%;
+}
+
+.hero-scene {
+  position: relative;
+}
+.hero-scene::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(../images/header.jpeg);
+  background-size: cover;
+  filter: brightness(0.3);
+}
+.hero-scene * {
+  position: relative;
+}
+.hero-scene .hero-scene-content {
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }/*# sourceMappingURL=main.css.map */
